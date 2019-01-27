@@ -1,5 +1,3 @@
-# Backend Design
-
 The backend will need to perform various functions. These are divided up into the following services:
 
 ## Config
